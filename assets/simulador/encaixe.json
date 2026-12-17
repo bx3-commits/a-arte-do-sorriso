@@ -1,0 +1,233 @@
+{
+  "canvas": [
+    1920,
+    1080
+  ],
+  "scale": 3,
+  "tones": [
+    "A2",
+    "A1",
+    "B1",
+    "BL3",
+    "BL2",
+    "BL1"
+  ],
+  "pieces": [
+    {
+      "id": 1,
+      "center": [
+        617,
+        570
+      ],
+      "rect": [
+        580,
+        459,
+        76,
+        222
+      ],
+      "delayMs": 255,
+      "durationMs": 910,
+      "offset": [
+        -217,
+        -133
+      ],
+      "files": {
+        "A2": "voo/A2-01.png",
+        "A1": "voo/A1-01.png",
+        "B1": "voo/B1-01.png",
+        "BL3": "voo/BL3-01.png",
+        "BL2": "voo/BL2-01.png",
+        "BL1": "voo/BL1-01.png"
+      }
+    },
+    {
+      "id": 2,
+      "center": [
+        682,
+        580
+      ],
+      "rect": [
+        632,
+        469,
+        99,
+        222
+      ],
+      "delayMs": 170,
+      "durationMs": 910,
+      "offset": [
+        -163,
+        -153
+      ],
+      "files": {
+        "A2": "voo/A2-02.png",
+        "A1": "voo/A1-02.png",
+        "B1": "voo/B1-02.png",
+        "BL3": "voo/BL3-02.png",
+        "BL2": "voo/BL2-02.png",
+        "BL1": "voo/BL1-02.png"
+      }
+    },
+    {
+      "id": 3,
+      "center": [
+        769,
+        590
+      ],
+      "rect": [
+        707,
+        479,
+        121,
+        222
+      ],
+      "delayMs": 85,
+      "durationMs": 910,
+      "offset": [
+        -109,
+        -173
+      ],
+      "files": {
+        "A2": "voo/A2-03.png",
+        "A1": "voo/A1-03.png",
+        "B1": "voo/B1-03.png",
+        "BL3": "voo/BL3-03.png",
+        "BL2": "voo/BL2-03.png",
+        "BL1": "voo/BL1-03.png"
+      }
+    },
+    {
+      "id": 4,
+      "center": [
+        891,
+        602
+      ],
+      "rect": [
+        804,
+        491,
+        174,
+        222
+      ],
+      "delayMs": 0,
+      "durationMs": 910,
+      "offset": [
+        -55,
+        -193
+      ],
+      "files": {
+        "A2": "voo/A2-04.png",
+        "A1": "voo/A1-04.png",
+        "B1": "voo/B1-04.png",
+        "BL3": "voo/BL3-04.png",
+        "BL2": "voo/BL2-04.png",
+        "BL1": "voo/BL1-04.png"
+      }
+    },
+    {
+      "id": 5,
+      "center": [
+        1042,
+        600
+      ],
+      "rect": [
+        954,
+        489,
+        177,
+        222
+      ],
+      "delayMs": 0,
+      "durationMs": 910,
+      "offset": [
+        55,
+        -193
+      ],
+      "files": {
+        "A2": "voo/A2-05.png",
+        "A1": "voo/A1-05.png",
+        "B1": "voo/B1-05.png",
+        "BL3": "voo/BL3-05.png",
+        "BL2": "voo/BL2-05.png",
+        "BL1": "voo/BL1-05.png"
+      }
+    },
+    {
+      "id": 6,
+      "center": [
+        1167,
+        585
+      ],
+      "rect": [
+        1107,
+        474,
+        121,
+        222
+      ],
+      "delayMs": 85,
+      "durationMs": 910,
+      "offset": [
+        109,
+        -173
+      ],
+      "files": {
+        "A2": "voo/A2-06.png",
+        "A1": "voo/A1-06.png",
+        "B1": "voo/B1-06.png",
+        "BL3": "voo/BL3-06.png",
+        "BL2": "voo/BL2-06.png",
+        "BL1": "voo/BL1-06.png"
+      }
+    },
+    {
+      "id": 7,
+      "center": [
+        1257,
+        568
+      ],
+      "rect": [
+        1204,
+        457,
+        112,
+        222
+      ],
+      "delayMs": 170,
+      "durationMs": 910,
+      "offset": [
+        163,
+        -153
+      ],
+      "files": {
+        "A2": "voo/A2-07.png",
+        "A1": "voo/A1-07.png",
+        "B1": "voo/B1-07.png",
+        "BL3": "voo/BL3-07.png",
+        "BL2": "voo/BL2-07.png",
+        "BL1": "voo/BL1-07.png"
+      }
+    },
+    {
+      "id": 8,
+      "center": [
+        1324,
+        564
+      ],
+      "rect": [
+        1292,
+        453,
+        77,
+        222
+      ],
+      "delayMs": 255,
+      "durationMs": 910,
+      "offset": [
+        217,
+        -133
+      ],
+      "files": {
+        "A2": "voo/A2-08.png",
+        "A1": "voo/A1-08.png",
+        "B1": "voo/B1-08.png",
+        "BL3": "voo/BL3-08.png",
+        "BL2": "voo/BL2-08.png",
+        "BL1": "voo/BL1-08.png"
+      }
+    }
+  ]
+}

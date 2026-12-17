@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Caio Valença | Projeto conceitual de odontologia estética</title>
+  <meta name="description" content="Uma edição interativa sobre odontologia estética em São Paulo. Explore tons e formatos de sorriso, observe a porcelana e conheça o personagem Caio Valença.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#080f18">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="A arte do sorriso | Caio Valença">
+  <meta property="og:description" content="Um projeto conceitual sobre o olhar, o sorriso e a luz na porcelana.">
+  <meta property="og:image" content="assets/img/abertura.webp">
+  <meta property="og:image:alt" content="Perfil de uma modelo à luz lateral sobre fundo azul-marinho.">
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="estilo.css">
+  <script type="module" src="app.js?v=filmes"></script>
+</head>
+<body>
+  <a class="pular" href="#conteudo">Ir para o conteúdo</a>
+  <header class="topo" id="inicio">
+    <a class="marca-texto" href="#inicio" aria-label="Caio Valença, início">Caio <em>Valença</em></a>
+    <div class="acoes-topo">
+      <button class="botao botao-linha" type="button" popovertarget="menu-principal">Menu <span class="menu-icone" aria-hidden="true"></span></button>
+      <a class="botao botao-linha" href="#agendar" aria-label="Agendar avaliação">Agendar <span class="nav-completo">avaliação</span> <span aria-hidden="true">↗</span></a>
+    </div>
+    <nav class="navegacao" id="menu-principal" aria-label="Navegação principal" popover>
+      <a href="#simulador">Simulador</a>
+      <a href="#caio">Sobre Caio</a>
+      <a href="#arquivo">Arquivo</a>
+    </nav>
+  </header>
+
+  <main id="conteudo">
+    <div class="historia">
+      <span class="marca-aproximacao" id="aproximacao" tabindex="-1"></span>
+      <span class="marca-simulador" id="simulador" tabindex="-1"></span>
+      <div class="historia-palco">
+    <section class="cine hero" aria-labelledby="titulo">
+      <div class="cine-palco">
+        <div class="arte arte--hero hero-imagem">
+          <picture>
+            <source media="(max-width: 700px)" srcset="assets/img/abertura-mobile.webp">
+            <img class="cine-poster" src="assets/img/abertura.webp" width="1600" height="900" alt="Perfil de uma modelo em luz suave, com o rosto voltado para a esquerda." fetchpriority="high">
+          </picture>
+          <video class="cine-video" muted playsinline preload="none" aria-hidden="true" tabindex="-1" data-filme="assets/filmes/01.mp4" data-filme-movel="assets/filmes/01-mobile.mp4"></video>
+          <canvas class="cine-canvas" aria-hidden="true"></canvas>
+        </div>
+        <div class="hero-textos moldura">
+          <div class="painel hero-primeiro">
+            <h1 class="rotulo" id="titulo">Odontologia estética em São Paulo</h1>
+            <p class="titulo-campanha">Existe uma<br class="quebra-hero"> <em>arte</em> por trás<br class="quebra-hero"> de cada sorriso.</p>
+            <a class="link-fio" href="#simulador">Experimentar o sorriso <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="painel hero-virada">
+            <p class="titulo-campanha">E ela começa<br class="quebra-hero"> <em>em você.</em></p>
+            <a class="link-fio" href="#agendar">Agendar avaliação <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cine macro" aria-labelledby="titulo-macro">
+      <div class="cine-palco">
+        <div class="arte arte--fundo macro-imagem">
+          <img class="cine-poster" src="assets/img/entrada-macro.webp" width="1600" height="900" loading="lazy" alt="Retrato frontal da modelo sorrindo, início da aproximação aos lábios.">
+          <video class="cine-video" muted playsinline preload="none" aria-hidden="true" tabindex="-1" data-filme="assets/filmes/02.mp4" data-filme-movel="assets/filmes/02-mobile.mp4"></video>
+          <canvas class="cine-canvas" aria-hidden="true"></canvas>
+          <div class="sorriso-palco" id="sorriso-palco">
+            <img id="sorriso-base" src="assets/img/sorriso.webp" width="1920" height="1080" loading="lazy" alt="Detalhe frontal do sorriso da modelo usado para comparar tons e contornos.">
+            <img id="sorriso-resultado" width="1920" height="1080" alt="" hidden>
+            <canvas id="sorriso-efeito" width="1920" height="1080" aria-hidden="true" hidden></canvas>
+            <span class="visor-estado" id="visor-estado" hidden>Original</span>
+          </div>
+        </div>
+        <div class="moldura macro-textos">
+          <div class="painel macro-painel">
+            <h2 class="titulo-secao" id="titulo-macro">O sorriso, <em>de perto.</em></h2>
+            <p>O olhar encontra a curva dos lábios e a luz que passa pela borda dos dentes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+        <div class="hero-rodape moldura">
+          <span class="rotulo" id="capitulo-filme">O primeiro olhar</span>
+          <span class="indicio-filme">Role para acompanhar <span aria-hidden="true">↓</span></span>
+          <button id="controle-movimento" type="button" hidden>Reduzir movimento</button>
+        </div>
+    <section class="secao simulador moldura" id="simulador-painel" aria-labelledby="titulo-simulador" inert>
+      <div class="painel intro-simulador">
+        <h2 class="titulo-secao" id="titulo-simulador">Monte <em>seu sorriso.</em></h2>
+        <p>Experimente uma tonalidade. Depois, descubra como o contorno muda a expressão.</p>
+      </div>
+      <div class="simulador-grade">
+        <div class="painel escolhas">
+          <fieldset id="tons" disabled>
+            <legend>Escolha o tom</legend>
+            <div class="opcoes opcoes-tons">
+              <label><input type="radio" name="tom" value="A2" checked><span class="amostra" style="--tom:#d5ba91" aria-hidden="true"></span>Original</label>
+              <label><input type="radio" name="tom" value="A1"><span class="amostra" style="--tom:#e0c9a3" aria-hidden="true"></span>Suave</label>
+              <label><input type="radio" name="tom" value="B1"><span class="amostra" style="--tom:#e8d5b4" aria-hidden="true"></span>Claro</label>
+              <label><input type="radio" name="tom" value="BL3"><span class="amostra" style="--tom:#eaddc7" aria-hidden="true"></span>Pérola</label>
+              <label><input type="radio" name="tom" value="BL2"><span class="amostra" style="--tom:#efe5d4" aria-hidden="true"></span>Luminoso</label>
+              <label><input type="radio" name="tom" value="BL1"><span class="amostra" style="--tom:#f7eee0" aria-hidden="true"></span>Intenso</label>
+            </div>
+          </fieldset>
+          <fieldset id="formas" disabled>
+            <legend>Ajuste o formato</legend>
+            <div class="opcoes opcoes-formas">
+              <label><input type="radio" name="forma" value="Natural" checked>Natural</label>
+              <label><input type="radio" name="forma" value="Soft">Suave</label>
+              <label><input type="radio" name="forma" value="Classic">Clássico</label>
+              <label><input type="radio" name="forma" value="Hollywood">Hollywood</label>
+              <label><input type="radio" name="forma" value="Bold">Marcante</label>
+            </div>
+          </fieldset>
+        </div>
+        <div class="visor-legenda">
+          <div class="visor-acoes">
+            <button class="botao botao-linha rever-voo" id="rever-voo" type="button" disabled>Ver o encaixe <span aria-hidden="true">↗</span></button>
+            <button class="link-fio" id="comparar" type="button" aria-pressed="false" disabled>Ver original</button>
+            <button class="link-fio" id="restaurar" type="button" disabled>Restaurar</button>
+          </div>
+          <p>Simulação ilustrativa em modelo. A escolha clínica depende de avaliação individual.</p>
+        </div>
+        <p class="selecao-status" id="selecao-status" role="status">Escolha uma tonalidade para liberar os formatos.</p>
+        <noscript><p>Ative o JavaScript para experimentar tons e formatos nesta demonstração.</p></noscript>
+      </div>
+    </section>
+      </div>
+    </div>
+
+    <section class="porcelana" id="porcelana" aria-labelledby="titulo-porcelana">
+      <div class="porcelana-palco">
+        <div class="arte arte--fundo porcelana-sorriso" aria-hidden="true">
+          <img src="assets/img/sorriso.webp" width="1920" height="1080" alt="" loading="lazy">
+          <img id="porcelana-resultado" width="1920" height="1080" alt="" hidden>
+        </div>
+        <div class="moldura porcelana-grade">
+          <div class="painel porcelana-texto">
+            <p class="rotulo">Facetas de porcelana</p>
+            <h2 class="titulo-secao" id="titulo-porcelana">A perfeição mora <em>nos detalhes.</em></h2>
+            <p>Uma borda translúcida deixa a luz passar. Uma curva suave muda o reflexo.</p>
+          </div>
+          <div class="arte arte--direita porcelana-peca">
+            <img src="assets/img/faceta.webp" width="1050" height="1050" loading="lazy" alt="Faceta de porcelana em detalhe, com reflexo na lateral e borda translúcida.">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao retrato" id="caio" aria-labelledby="titulo-caio">
+      <picture class="arte arte--fundo retrato-ambiente" aria-hidden="true">
+        <source media="(max-width: 700px)" srcset="assets/img/consultorio-mobile.webp">
+        <img src="assets/img/consultorio.webp" width="1600" height="900" loading="lazy" alt="">
+      </picture>
+      <div class="moldura retrato-grade">
+        <div class="painel retrato-texto">
+          <p class="rotulo">Dentística e prótese dentária</p>
+          <h2 class="titulo-secao" id="titulo-caio">Dr. Caio <em>Valença</em></h2>
+          <p class="retrato-citacao">Antes de desenhar um sorriso, Caio quer saber o que você faz questão de preservar.</p>
+          <p>Mineiro de Belo Horizonte, Caio é o dentista que esta edição imagina em um consultório nos Jardins, em São Paulo.</p>
+          <p class="nota">Personagem fictício · Projeto conceitual</p>
+        </div>
+        <figure class="arte arte--direita retrato-primeiro-plano">
+          <img src="assets/img/caio-recorte.webp" width="1122" height="1402" loading="lazy" decoding="async" alt="Dr. Caio Valença, personagem fictício, com os antebraços apoiados em uma mesa de madeira.">
+        </figure>
+      </div>
+    </section>
+
+    <section class="secao arquivo moldura" id="arquivo" aria-labelledby="titulo-arquivo">
+      <div class="painel arquivo-titulo">
+        <h2 class="titulo-secao" id="titulo-arquivo">Arquivo <em>de sorrisos.</em></h2>
+        <p class="nota">Estudos editoriais · Imagens ilustrativas</p>
+      </div>
+      <div class="arquivo-grade">
+        <figure class="arquivo-figura">
+          <div class="arte arte--fundo arquivo-janela" id="arquivo-janela">
+            <img id="arquivo-foto" src="assets/img/expressao.webp" width="1060" height="1325" loading="lazy" alt="Modelo sorri de perfil e olha para o lado, com a luz incidindo nas maçãs do rosto.">
+          </div>
+          <button class="botao botao-linha ampliar" id="ampliar" type="button" disabled>Ampliar detalhe <span aria-hidden="true">↗</span></button>
+        </figure>
+        <div class="painel arquivo-textos">
+          <div class="arquivo-indice" id="arquivo-indice" role="group" aria-label="Escolher estudo editorial">
+            <button type="button" aria-label="1. Expressão" aria-pressed="true" data-foto="0" disabled>01</button>
+            <button type="button" aria-label="2. Contorno" aria-pressed="false" data-foto="1" disabled>02</button>
+            <button type="button" aria-label="3. Translucidez" aria-pressed="false" data-foto="2" disabled>03</button>
+          </div>
+          <div class="arquivo-legenda" aria-live="polite">
+            <h3 id="arquivo-nome">Expressão</h3>
+            <p id="arquivo-legenda">O sorriso começa no olhar. Observe como as maçãs do rosto acompanham o gesto.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="secao agendar" id="agendar" aria-labelledby="titulo-agendar">
+      <picture class="arte arte--direita agendar-foto">
+        <source media="(max-width: 700px)" srcset="assets/img/consultorio-mobile.webp">
+        <img src="assets/img/consultorio.webp" width="1600" height="900" loading="lazy" alt="Consultório ilustrativo com cadeira marfim, madeira escura, ônix iluminado e vista urbana.">
+      </picture>
+      <div class="moldura agendar-grade">
+        <div class="painel agendar-texto">
+          <p class="rotulo">Avaliação do sorriso</p>
+          <h2 class="titulo-secao" id="titulo-agendar">Seu próximo sorriso começa <em>com uma conversa.</em></h2>
+          <p>Na primeira consulta, conte o que gostaria de mudar e o que prefere preservar.</p>
+          <a class="botao botao-claro" id="agendar-acao" href="#aviso-conceitual">Agendar uma avaliação <span aria-hidden="true">↗</span></a>
+          <a class="link-fio" href="#simulador">Rever minha escolha <span aria-hidden="true">↖</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape moldura">
+    <a class="marca-texto" href="#inicio">Caio <em>Valença</em></a>
+    <p id="aviso-conceitual">Projeto conceitual. Não há agendamento real.</p>
+    <a class="link-fio" href="#inicio">Voltar ao início <span aria-hidden="true">↑</span></a>
+  </footer>
+
+  <dialog class="dialogo" id="dialogo-agendar" aria-labelledby="aviso-agendar">
+    <form method="dialog"><button class="fechar" aria-label="Fechar aviso">×</button></form>
+    <h2 id="aviso-agendar">Projeto <em>conceitual.</em></h2>
+    <p>Não há agendamento real.</p>
+    <form method="dialog"><button class="botao botao-claro">Entendi</button></form>
+  </dialog>
+
+  <dialog class="dialogo dialogo-arquivo" id="dialogo-arquivo" aria-labelledby="titulo-detalhe">
+    <div class="detalhe-topo">
+      <h2 id="titulo-detalhe">Detalhe da fotografia</h2>
+      <form method="dialog"><button class="fechar" aria-label="Fechar detalhe">×</button></form>
+    </div>
+    <div class="detalhe-visor" tabindex="0" aria-label="Fotografia ampliada. Use o toque ou as setas para mover a imagem."><img id="detalhe-foto" alt=""></div>
+    <div class="detalhe-acoes">
+      <button class="botao botao-linha" id="zoom" type="button" aria-pressed="false">Aproximar</button>
+      <form method="dialog"><button class="link-fio">Voltar ao arquivo</button></form>
+    </div>
+  </dialog>
+</body>
+</html>
